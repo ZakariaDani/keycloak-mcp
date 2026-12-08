@@ -191,14 +191,16 @@ entry file and loads secrets from `.env` (so no secrets appear on the command li
 # From the project root
 P="$(pwd)"
 claude mcp add keycloak --scope user -- \
-  "$P/node_modules/.bin/tsx" --env-file="$P/.env" "$P/src/index.ts"
+  "$P/node_modules/.bin/tsx" --tsconfig "$P/tsconfig.json" --env-file="$P/.env" "$P/src/index.ts"
 ```
+
+`--tsconfig` is required: the sources import `@/…` aliases, and without it `tsx` looks for `tsconfig.json` in the folder the client starts from.
 
 Verify it connected:
 
 ```bash
 claude mcp list
-# keycloak: .../tsx --env-file=.../.env .../src/index.ts - ✔ Connected
+# keycloak: .../tsx --tsconfig .../tsconfig.json --env-file=.../.env .../src/index.ts - ✔ Connected
 ```
 
 Prefer passing env vars explicitly instead of an `.env` file? Use `--env` flags:
@@ -210,7 +212,7 @@ claude mcp add keycloak --scope user \
   --env KEYCLOAK_REALM=master \
   --env KEYCLOAK_CLIENT_ID=keycloak-mcp \
   --env KEYCLOAK_CLIENT_SECRET=your-service-account-secret \
-  -- "$P/node_modules/.bin/tsx" "$P/src/index.ts"
+  -- "$P/node_modules/.bin/tsx" --tsconfig "$P/tsconfig.json" "$P/src/index.ts"
 ```
 
 To remove it later: `claude mcp remove keycloak`.
@@ -230,6 +232,8 @@ Add a `keycloak` entry under `mcpServers` (use **absolute paths**):
     "keycloak": {
       "command": "/absolute/path/to/keycloak-mcp/node_modules/.bin/tsx",
       "args": [
+        "--tsconfig",
+        "/absolute/path/to/keycloak-mcp/tsconfig.json",
         "--env-file=/absolute/path/to/keycloak-mcp/.env",
         "/absolute/path/to/keycloak-mcp/src/index.ts"
       ]
@@ -245,7 +249,11 @@ Or pass credentials inline via `env` instead of `--env-file`:
   "mcpServers": {
     "keycloak": {
       "command": "/absolute/path/to/keycloak-mcp/node_modules/.bin/tsx",
-      "args": ["/absolute/path/to/keycloak-mcp/src/index.ts"],
+      "args": [
+        "--tsconfig",
+        "/absolute/path/to/keycloak-mcp/tsconfig.json",
+        "/absolute/path/to/keycloak-mcp/src/index.ts"
+      ],
       "env": {
         "KEYCLOAK_BASE_URL": "http://localhost:8080",
         "KEYCLOAK_REALM": "master",
