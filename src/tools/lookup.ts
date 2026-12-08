@@ -56,26 +56,32 @@ export async function findIdpMapper(
 }
 
 /**
- * Resolve a group by its full path (e.g. /parent/child) or, failing that, by
- * name, searching the whole group tree. Returns null when not found.
+ * Resolve a group by its full path (e.g. /parent/child) or by name, searching the whole
+ * group tree. Returns null when not found, and throws when a name fits more than one group.
  */
 export async function findGroup(
   kc: KeycloakAdminClient,
   realm: string,
   pathOrName: string
 ): Promise<GroupRepresentation | null> {
-  const groups = await kc.groups.find({ realm, search: pathOrName });
+  const isPath = pathOrName.includes("/");
+  const path = pathOrName.startsWith("/") ? pathOrName : `/${pathOrName}`;
+  // Keycloak searches group names only, so a path is searched by its last part.
+  const search = isPath ? path.slice(path.lastIndexOf("/") + 1) : pathOrName;
+  const groups = await kc.groups.find({ realm, search });
 
-  const target = pathOrName.startsWith("/") ? pathOrName : `/${pathOrName}`;
+  const matching = (nodes: GroupRepresentation[]): GroupRepresentation[] =>
+    nodes.flatMap(node => [
+      ...((isPath ? node.path === path : node.name === pathOrName) ? [node] : []),
+      ...matching(node.subGroups ?? [])
+    ]);
 
-  const walk = (nodes: GroupRepresentation[]): GroupRepresentation | null => {
-    for (const node of nodes) {
-      if (node.path === target || node.name === pathOrName) return node;
-      const found = walk(node.subGroups ?? []);
-      if (found) return found;
-    }
-    return null;
-  };
+  const matches = matching(groups);
 
-  return walk(groups);
+  if (matches.length > 1) {
+    const paths = matches.map(group => group.path).join(", ");
+    throw new Error(`Several groups are named "${pathOrName}": ${paths}. Use the full path.`);
+  }
+
+  return matches[0] ?? null;
 }
