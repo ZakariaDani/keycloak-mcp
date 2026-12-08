@@ -1,4 +1,5 @@
 import { TOOL_GROUPS, type ToolGroupName } from "@/tools/groups.js";
+import { guardArguments } from "@/tools/safe-arguments.js";
 import { parseToolGroups } from "@/tools/select-groups.js";
 import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp";
 
@@ -10,10 +11,11 @@ import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp";
 export function registerTools(server: McpServer, selection: string | undefined = process.env.KEYCLOAK_TOOLS) {
   const names = parseToolGroups(selection, Object.keys(TOOL_GROUPS)) as ToolGroupName[];
 
+  const guarded = guardArguments(server);
   let count = 0;
   for (const name of names) {
     for (const register of TOOL_GROUPS[name]) {
-      register(server);
+      register(guarded);
       count += 1;
     }
   }
