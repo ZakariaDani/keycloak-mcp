@@ -15,7 +15,7 @@ export function registerDeleteOrganization(server: McpServer) {
         "organization manages (created through it) may be deleted with it. Cannot be undone; to " +
         "suspend instead, use update-organization with enabled=false.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         organization: z.string().describe("Organization name or alias")
       }
     },

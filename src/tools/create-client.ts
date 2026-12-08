@@ -12,7 +12,7 @@ export function registerCreateClient(server: McpServer) {
         "set publicClient for SPAs or serviceAccountsEnabled for machine-to-machine clients. " +
         "Fails if the clientId already exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The clientId string for the new client, e.g. my-backend"),
         name: z.string().optional().describe("Optional display name"),
         description: z.string().optional().describe("Optional description"),

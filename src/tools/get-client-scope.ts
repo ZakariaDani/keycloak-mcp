@@ -12,7 +12,7 @@ export function registerGetClientScope(server: McpServer) {
         "Get one client scope by name: protocol, description, attributes and its protocol " +
         "mappers (the claims the scope adds to tokens).",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Client scope name, e.g. profile or my-scope")
       }
     },

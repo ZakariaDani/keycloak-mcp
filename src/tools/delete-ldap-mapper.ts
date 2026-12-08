@@ -16,7 +16,7 @@ export function registerDeleteLdapMapper(server: McpServer) {
         "Remove a mapper (by name) from an LDAP federation provider. Users already imported " +
         "keep the attributes/groups/roles it set; later syncs stop applying it. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         provider: z.string().describe("Federation provider name"),
         name: z.string().describe("Name of the mapper to delete")
       }

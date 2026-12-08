@@ -12,7 +12,7 @@ export function registerDeleteAuthorizationPermission(server: McpServer) {
         "Delete a permission (by name) from a resource server. The resources and policies it " +
         "linked are kept, but the access it granted is gone. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend"),
         name: z.string().describe("Permission name to delete")
       }

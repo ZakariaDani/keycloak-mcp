@@ -15,7 +15,7 @@ export function registerListAuthorizationPermissions(server: McpServer) {
         "resources, scopes and policies it links (one extra round of calls per permission, so " +
         "use filters on large servers).",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend"),
         name: z.string().optional().describe("Filter on permission name (partial match)"),
         resource: z.string().optional().describe("Only permissions covering this resource name"),

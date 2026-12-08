@@ -13,7 +13,7 @@ export function registerDeleteAuthenticationFlow(server: McpServer) {
         "subflows. Built-in flows and flows currently bound to the realm are refused; re-bind " +
         "the realm first with set-realm-flow-binding. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         flow: z.string().describe("Flow alias to delete, e.g. browser-with-otp")
       }
     },

@@ -14,7 +14,7 @@ export function registerRemoveCompositeRoles(server: McpServer) {
         "parent is a realm role, or a client role when clientId is given. All roles must " +
         "exist, otherwise nothing is changed.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         roleName: z.string().describe("Parent role name, e.g. billing-admin"),
         clientId: z
           .string()

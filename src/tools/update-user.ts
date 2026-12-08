@@ -13,7 +13,7 @@ export function registerUpdateUser(server: McpServer) {
         "user, identified by username. Only the fields you supply are changed; omitted fields " +
         "are left untouched. Requires at least one field to update.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe"),
         email: z.string().email().optional().describe("New email address"),
         firstName: z.string().optional().describe("New first name"),

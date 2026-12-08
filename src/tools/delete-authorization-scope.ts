@@ -13,7 +13,7 @@ export function registerDeleteAuthorizationScope(server: McpServer) {
         "every resource that had it and from scope permissions that referenced it, so access " +
         "rules built on it stop applying. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend"),
         name: z.string().describe("Scope name to delete")
       }

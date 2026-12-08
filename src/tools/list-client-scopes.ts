@@ -12,7 +12,7 @@ export function registerListClientScopes(server: McpServer) {
         "List client scopes of a realm (id, name, protocol, description). When a clientId is " +
         "supplied, instead list the default and optional scopes assigned to that client.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z
           .string()
           .optional()

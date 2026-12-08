@@ -12,7 +12,7 @@ export function registerListAdminEvents(server: McpServer) {
         "API), newest first. Requires admin event storage to be enabled in the realm's Events " +
         "settings. Filter by operation, resource type or resource path.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         operationTypes: z
           .string()
           .optional()

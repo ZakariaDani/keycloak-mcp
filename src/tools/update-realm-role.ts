@@ -11,7 +11,7 @@ export function registerUpdateRealmRole(server: McpServer) {
         "Rename a realm role and/or change its description. Only supplied fields change. " +
         "Requires at least one of newName or description.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Current name of the realm role"),
         newName: z.string().optional().describe("New name for the role"),
         description: z.string().optional().describe("New description")

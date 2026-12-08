@@ -12,7 +12,7 @@ export function registerUpdateGroup(server: McpServer) {
         "Rename a group (by path or name). Its members, subgroups and role mappings are kept; " +
         "the group path changes to reflect the new name.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         group: z.string().describe("Group path (e.g. /staff/admins) or group name"),
         newName: z.string().describe("New name for the group")
       }

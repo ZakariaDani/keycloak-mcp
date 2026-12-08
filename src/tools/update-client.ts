@@ -13,7 +13,7 @@ export function registerUpdateClient(server: McpServer) {
         "changed; omitted fields are left untouched. Note redirectUris and webOrigins REPLACE " +
         "the existing lists. Requires at least one field to update.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The client's clientId string, e.g. my-backend"),
         name: z.string().optional().describe("New display name"),
         description: z.string().optional().describe("New description"),

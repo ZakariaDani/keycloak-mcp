@@ -14,7 +14,7 @@ export function registerGetOrganization(server: McpServer) {
         "domains, attributes and linked identity providers. Use list-organization-members for " +
         "its members.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         organization: z.string().describe("Organization name or alias, e.g. acme")
       }
     },

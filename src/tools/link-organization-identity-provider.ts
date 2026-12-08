@@ -14,7 +14,7 @@ export function registerLinkOrganizationIdentityProvider(server: McpServer) {
         "organization, so its members can sign in through it. An identity provider can belong " +
         "to only one organization. Fails if it is already linked elsewhere.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         organization: z.string().describe("Organization name or alias"),
         alias: z.string().describe("Identity provider alias, e.g. acme-oidc")
       }

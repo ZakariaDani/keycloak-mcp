@@ -14,7 +14,7 @@ export function registerRemoveImportedFederatedUsers(server: McpServer) {
         "in or a sync runs, but anything stored only in Keycloak for them (role/group mappings, " +
         "attributes, sessions) is lost. Affects ALL users of that provider. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Provider name")
       }
     },

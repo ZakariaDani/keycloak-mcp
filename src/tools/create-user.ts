@@ -11,7 +11,7 @@ export function registerCreateUser(server: McpServer) {
         "Create a new user in a Keycloak realm. Returns the new user's id. Optionally set an " +
         "initial (non-temporary) password. Fails if the username already exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Username for the new user, e.g. jdoe"),
         email: z.string().email().optional().describe("Email address"),
         firstName: z.string().optional().describe("First name"),

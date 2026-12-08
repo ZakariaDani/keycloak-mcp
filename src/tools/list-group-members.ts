@@ -12,7 +12,7 @@ export function registerListGroupMembers(server: McpServer) {
         "List the members of a Keycloak group, identified by its full path (e.g. /parent/child) " +
         "or by name. Returns id, username, email and enabled status. Supports pagination.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         group: z.string().describe("Group path (e.g. /admins) or group name"),
         first: z.number().int().min(0).default(0).describe("Pagination offset"),
         max: z.number().int().min(1).max(200).default(50).describe("Page size")

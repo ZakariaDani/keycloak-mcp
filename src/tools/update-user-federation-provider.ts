@@ -22,7 +22,7 @@ export function registerUpdateUserFederationProvider(server: McpServer) {
         "disables). Set enabled=false to pause the provider without deleting it. The provider's " +
         "name and type cannot be changed.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Provider name"),
         config: configRecordSchema.describe("Settings to set or overwrite, e.g. {\"fullSyncPeriod\": 86400}")
       }

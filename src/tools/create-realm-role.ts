@@ -11,7 +11,7 @@ export function registerCreateRealmRole(server: McpServer) {
         "Create a realm-level role. Optionally set a description. Fails if a role with the " +
         "same name already exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Name of the new realm role, e.g. billing-admin"),
         description: z.string().optional().describe("Optional human-readable description")
       }

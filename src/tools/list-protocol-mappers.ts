@@ -12,7 +12,7 @@ export function registerListProtocolMappers(server: McpServer) {
         "List the protocol mappers defined directly on a client (by clientId): name, mapper " +
         "type and config. These control which claims end up in its tokens.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The client's clientId string, e.g. my-backend")
       }
     },

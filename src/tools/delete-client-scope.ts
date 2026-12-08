@@ -12,7 +12,7 @@ export function registerDeleteClientScope(server: McpServer) {
         "Delete a client scope (by name) from a realm, with its mappers. It is detached from " +
         "every client that used it, so their tokens lose the claims it provided. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Client scope name to delete")
       }
     },

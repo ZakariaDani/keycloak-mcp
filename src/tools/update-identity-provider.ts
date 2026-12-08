@@ -12,7 +12,7 @@ export function registerUpdateIdentityProvider(server: McpServer) {
         "MERGED into the existing config (other keys are kept). Use enabled=false to switch a " +
         "provider off without deleting it. Requires at least one field.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         alias: z.string().describe("Identity provider alias, e.g. google"),
         displayName: z.string().optional().describe("New login-button label"),
         enabled: z.boolean().optional().describe("Enable or disable the provider"),

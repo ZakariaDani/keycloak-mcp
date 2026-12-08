@@ -14,7 +14,7 @@ export function registerListAuthenticationFlows(server: McpServer) {
         "realm bindings currently use each flow (e.g. boundTo: [\"browser\"]). Use " +
         "get-authentication-flow to see a flow's steps.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm")
+        realm: z.string().describe("Realm name, e.g. my-realm")
       }
     },
     async ({ realm }) => {

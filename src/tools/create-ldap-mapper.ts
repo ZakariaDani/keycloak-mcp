@@ -22,7 +22,7 @@ export function registerCreateLdapMapper(server: McpServer) {
         "\"user.model.attribute\": \"department\", \"read.only\": true, " +
         "\"always.read.value.from.ldap\": false, \"is.mandatory.in.ldap\": false}.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         provider: z.string().describe("Federation provider name"),
         name: z.string().describe("Name of the mapper, e.g. department"),
         mapperType: z.string().describe("Mapper type id, e.g. user-attribute-ldap-mapper"),

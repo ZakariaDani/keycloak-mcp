@@ -14,7 +14,7 @@ export function registerAddCompositeRoles(server: McpServer) {
         "Children can be realm roles and/or client roles (give clientId per child). All roles " +
         "must exist, otherwise nothing is changed. Idempotent for children already present.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         roleName: z.string().describe("Parent role name, e.g. billing-admin"),
         clientId: z
           .string()

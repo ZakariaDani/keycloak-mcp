@@ -12,7 +12,7 @@ export function registerListClientRoles(server: McpServer) {
         "List the roles defined by a specific client in a Keycloak realm, identified by " +
         "its clientId (the human-readable string, e.g. account-console).",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z
           .string()
           .describe("The client's clientId string, e.g. account-console")

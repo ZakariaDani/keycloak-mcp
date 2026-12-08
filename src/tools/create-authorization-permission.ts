@@ -24,7 +24,7 @@ export function registerCreateAuthorizationPermission(server: McpServer) {
         "it. Everything is given by name and must exist already; policies must list at least " +
         "one. decisionStrategy says how several policies combine. Fails if the name exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend"),
         name: z.string().describe("Unique permission name, e.g. finance-can-view-invoices"),
         type: z.enum(["resource", "scope"]).describe("Resource-based or scope-based permission"),

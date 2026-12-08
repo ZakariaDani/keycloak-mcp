@@ -16,7 +16,7 @@ export function registerSetRealmFlowBinding(server: McpServer) {
         "everyone out of the realm. Inspect it first with get-authentication-flow. " +
         "(A provider's first-broker-login flow is set on the identity provider, not here.)",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         binding: flowBindingSchema.describe("Which purpose to bind the flow to"),
         flow: z.string().describe("Alias of the top-level flow to use, e.g. browser-with-otp")
       }

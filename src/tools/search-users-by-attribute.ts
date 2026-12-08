@@ -11,7 +11,7 @@ export function registerSearchUsersByAttribute(server: McpServer) {
         "Find users by a custom attribute key/value pair (exact match on the attribute). " +
         "Returns id, username, email and enabled status. Supports pagination.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         attribute: z.string().describe("Attribute key, e.g. department"),
         value: z.string().describe("Attribute value to match, e.g. finance"),
         first: z.number().int().min(0).default(0).describe("Pagination offset"),

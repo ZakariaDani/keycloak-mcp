@@ -11,7 +11,7 @@ export function registerListUsers(server: McpServer) {
         "List users of a Keycloak realm. Returns id, username, email, enabled status " +
         "and federation link. Supports pagination via first/max.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         search: z.string().optional().describe("Optional filter on username/email/name"),
         first: z.number().int().min(0).default(0).describe("Pagination offset"),
         max: z.number().int().min(1).max(200).default(50).describe("Page size")

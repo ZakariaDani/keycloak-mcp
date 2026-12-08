@@ -12,7 +12,7 @@ export function registerLogoutUser(server: McpServer) {
         "Revoke all active sessions of a user (by username), forcing re-authentication on " +
         "every device. Useful for security response after a credential compromise.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe")
       }
     },

@@ -12,7 +12,7 @@ export function registerRemoveUserFromGroup(server: McpServer) {
         "Remove a user (by username) from a group (by path or name). Idempotent: removing a " +
         "user not in the group is a no-op.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe"),
         group: z.string().describe("Group path (e.g. /admins) or group name")
       }

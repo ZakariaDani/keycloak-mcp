@@ -14,7 +14,7 @@ export function registerListCompositeRoles(server: McpServer) {
         "(clientId null) or a client role (with its clientId). Returns an empty list when the " +
         "role is not composite.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         roleName: z.string().describe("Parent role name, e.g. billing-admin"),
         clientId: z
           .string()

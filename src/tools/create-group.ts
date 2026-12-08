@@ -12,7 +12,7 @@ export function registerCreateGroup(server: McpServer) {
         "Create a group in a realm. Creates a top-level group, or a nested child when a " +
         "parent group (by path or name) is supplied. Fails if the group already exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Name of the new group, e.g. admins"),
         parent: z
           .string()

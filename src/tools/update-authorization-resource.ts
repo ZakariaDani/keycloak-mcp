@@ -14,7 +14,7 @@ export function registerUpdateAuthorizationResource(server: McpServer) {
         "existing authorization scopes. The resource's name cannot be changed. Requires at " +
         "least one field.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend"),
         name: z.string().describe("Name of the existing resource"),
         displayName: z.string().optional().describe("New display name"),

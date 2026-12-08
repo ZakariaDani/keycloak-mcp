@@ -15,7 +15,7 @@ export function registerInviteOrganizationUser(server: McpServer) {
         "invitation lets them register. Needs SMTP configured on the realm " +
         "(update-realm-smtp). Track it with list-organization-invitations.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         organization: z.string().describe("Organization name or alias"),
         email: z.string().email().describe("Email address to invite"),
         firstName: z.string().optional().describe("First name, for a new user"),

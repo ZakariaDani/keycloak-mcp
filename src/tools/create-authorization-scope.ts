@@ -14,7 +14,7 @@ export function registerCreateAuthorizationScope(server: McpServer) {
         "create-authorization-resource / update-authorization-resource, and grant it with " +
         "create-authorization-permission. Fails if the name already exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend"),
         name: z.string().describe("Scope name, e.g. view"),
         displayName: z.string().optional().describe("Optional human-readable name")

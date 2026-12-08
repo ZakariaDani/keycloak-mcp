@@ -13,7 +13,7 @@ export function registerAssignClientScopeToClient(server: McpServer) {
         "applied to the client's tokens; an optional scope only when the client requests it via " +
         "the scope parameter. Idempotent.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The client's clientId string, e.g. my-backend"),
         scope: z.string().describe("Client scope name, e.g. profile"),
         type: z

@@ -13,7 +13,7 @@ export function registerListEvents(server: McpServer) {
         "first. Useful for debugging failed logins. Requires event storage to be enabled in the " +
         "realm's Events settings. Filter by type, username, clientId, IP or date range.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         type: z
           .array(z.string())
           .optional()

@@ -12,7 +12,7 @@ export function registerUnlockUser(server: McpServer) {
         "Clear the brute-force lockout for a user (by username), resetting their failed-login " +
         "counter so they can sign in again. Does not change their password.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe")
       }
     },

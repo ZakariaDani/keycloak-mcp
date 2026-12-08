@@ -13,7 +13,7 @@ export function registerListOrganizationInvitations(server: McpServer) {
         "List the invitations of an organization (by name or alias): email, name, status " +
         "(PENDING or EXPIRED) and when each was sent and expires. Invite links are not returned.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         organization: z.string().describe("Organization name or alias"),
         status: z.enum(["PENDING", "EXPIRED"]).optional().describe("Only this status"),
         email: z.string().optional().describe("Filter on email"),

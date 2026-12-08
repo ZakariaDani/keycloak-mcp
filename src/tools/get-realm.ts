@@ -13,7 +13,7 @@ export function registerGetRealm(server: McpServer) {
         "token/session lifespans, locale/theme, event storage and whether SMTP is configured. " +
         "Use get-realm-smtp for the SMTP details.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm")
+        realm: z.string().describe("Realm name, e.g. my-realm")
       }
     },
     async ({ realm }) => {

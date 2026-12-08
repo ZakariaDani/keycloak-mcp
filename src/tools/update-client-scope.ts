@@ -13,7 +13,7 @@ export function registerUpdateClientScope(server: McpServer) {
         "MERGED into the existing ones. Use delete-client-scope + create-client-scope to rename " +
         "or change protocol. Requires at least one field.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Current scope name"),
         description: z.string().optional().describe("New description"),
         attributes: z

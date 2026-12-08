@@ -12,7 +12,7 @@ export function registerListIdentityProviderMappers(server: McpServer) {
         "They control how claims from the external provider become user attributes, roles or " +
         "group memberships on first/every login.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         alias: z.string().describe("Identity provider alias, e.g. google")
       }
     },

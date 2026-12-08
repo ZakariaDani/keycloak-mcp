@@ -12,7 +12,7 @@ export function registerAssignRealmRole(server: McpServer) {
         "Assign a realm-level role to a user (both identified by name). Idempotent: assigning " +
         "an already-assigned role is a no-op.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe"),
         roleName: z.string().describe("Realm role name to assign, e.g. offline_access")
       }

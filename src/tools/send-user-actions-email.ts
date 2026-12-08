@@ -12,7 +12,7 @@ export function registerSendUserActionsEmail(server: McpServer) {
         "Send a user (by username) an email prompting them to perform required actions, e.g. " +
         "VERIFY_EMAIL or UPDATE_PASSWORD. Requires SMTP to be configured on the realm.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe"),
         actions: z
           .array(z.string())

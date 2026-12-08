@@ -14,7 +14,7 @@ export function registerAddAuthenticationSubflow(server: McpServer) {
         "registration forms. The subflow's alias must be unique in the realm. Add steps into it " +
         "afterwards with add-flow-execution using the subflow's alias as `flow`.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         flow: z.string().describe("Alias of the parent flow or subflow"),
         alias: z.string().describe("Unique alias for the new subflow, e.g. browser-otp-forms"),
         type: z.enum(["basic-flow", "form-flow"]).default("basic-flow").describe("Subflow type"),

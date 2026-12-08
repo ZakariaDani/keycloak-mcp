@@ -15,7 +15,7 @@ export function registerRemoveOrganizationMember(server: McpServer) {
         "kept, but a MANAGED member (created through the organization) may be deleted along " +
         "with the membership. Check list-organization-members for the membership type first.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         organization: z.string().describe("Organization name or alias"),
         username: z.string().describe("Exact username of the member")
       }

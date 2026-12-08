@@ -11,7 +11,7 @@ export function registerListUserOrganizations(server: McpServer) {
     {
       description: "List the organizations a user (by username) belongs to: name, alias and enabled flag.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe")
       }
     },

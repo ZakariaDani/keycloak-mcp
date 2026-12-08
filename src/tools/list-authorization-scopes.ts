@@ -13,7 +13,7 @@ export function registerListAuthorizationScopes(server: McpServer) {
         "a resource, e.g. view, edit, delete). These are not OAuth client scopes. Optional name " +
         "filter, paginated.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend"),
         name: z.string().optional().describe("Filter on scope name (partial match)"),
         first: z.number().int().min(0).default(0).describe("Pagination offset"),

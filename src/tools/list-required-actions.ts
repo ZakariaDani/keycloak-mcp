@@ -14,7 +14,7 @@ export function registerListRequiredActions(server: McpServer) {
         "to every new user) and its priority order. Aliases are what send-user-actions-email " +
         "takes.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm")
+        realm: z.string().describe("Realm name, e.g. my-realm")
       }
     },
     async ({ realm }) => {

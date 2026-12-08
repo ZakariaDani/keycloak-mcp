@@ -12,7 +12,7 @@ export function registerDeleteGroup(server: McpServer) {
         "Delete a group (by path or name) from a realm. This also removes all of its " +
         "subgroups and their memberships. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         group: z.string().describe("Group path (e.g. /admins) or group name")
       }
     },

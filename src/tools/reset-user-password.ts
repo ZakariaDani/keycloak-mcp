@@ -12,7 +12,7 @@ export function registerResetUserPassword(server: McpServer) {
         "Set a new password for a user (by username). When temporary is true, the user must " +
         "change the password at next login.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe"),
         password: z.string().min(1).describe("The new password value"),
         temporary: z

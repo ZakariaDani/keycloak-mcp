@@ -11,7 +11,7 @@ export function registerDeleteRealmRole(server: McpServer) {
         "Delete a realm-level role by name. This removes the role from every user and group " +
         "it was mapped to. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Name of the realm role to delete, e.g. billing-admin")
       }
     },

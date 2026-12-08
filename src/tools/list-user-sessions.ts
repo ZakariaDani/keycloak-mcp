@@ -12,7 +12,7 @@ export function registerListUserSessions(server: McpServer) {
         "List the active sessions of a user (by username), including start/last-access " +
         "times, IP address and the clients used in each session.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe")
       }
     },

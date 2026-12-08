@@ -17,7 +17,7 @@ export function registerListLdapMapperTypes(server: McpServer) {
         "group-ldap-mapper, role-ldap-mapper, full-name-ldap-mapper, ...), with the config " +
         "properties each takes. Call before create-ldap-mapper to get a valid type and config keys.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         provider: z.string().describe("Federation provider name")
       }
     },

@@ -13,7 +13,7 @@ export function registerListAuthorizationResources(server: McpServer) {
         "name, type, URIs and the authorization scopes attached to each. Filter by name, type, " +
         "URI or owner; paginated.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend"),
         name: z.string().optional().describe("Filter on resource name (partial match)"),
         type: z.string().optional().describe("Filter on resource type, e.g. urn:my-backend:resources:invoice"),

@@ -12,7 +12,7 @@ export function registerListUserCredentials(server: McpServer) {
         "List a user's stored credentials (by username): id, type (e.g. password, otp), " +
         "label and creation date. Secret values are never returned.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe")
       }
     },

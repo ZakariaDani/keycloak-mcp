@@ -12,7 +12,7 @@ export function registerListUserGroups(server: McpServer) {
         "List the groups a user (by username) is a direct member of. Returns id, name and " +
         "full path for each group.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe")
       }
     },

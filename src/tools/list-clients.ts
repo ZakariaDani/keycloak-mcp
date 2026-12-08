@@ -11,7 +11,7 @@ export function registerListClients(server: McpServer) {
         "List clients of a Keycloak realm. Returns id, clientId, name, enabled status, " +
         "protocol and whether the client is public. Supports filtering by clientId and pagination.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z
           .string()
           .optional()

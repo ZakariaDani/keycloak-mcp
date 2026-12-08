@@ -14,7 +14,7 @@ export function registerSyncUserFederationProvider(server: McpServer) {
         "Returns how many users were added, updated, removed and failed. A full sync of a large " +
         "directory can take a while.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Provider name"),
         mode: z.enum(["full", "changed"]).default("changed").describe("full or changed-users sync")
       }

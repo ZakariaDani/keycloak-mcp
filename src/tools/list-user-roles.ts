@@ -18,7 +18,7 @@ export function registerListUserRoles(server: McpServer) {
         "List a user's directly-assigned role mappings (by username): realm roles plus, " +
         "grouped by client, any client roles.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe")
       }
     },

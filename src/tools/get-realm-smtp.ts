@@ -11,7 +11,7 @@ export function registerGetRealmSmtp(server: McpServer) {
         "Get a realm's SMTP (outgoing email) settings: host, port, from address, auth, ssl and " +
         "starttls. The password is never returned, only whether one is set.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm")
+        realm: z.string().describe("Realm name, e.g. my-realm")
       }
     },
     async ({ realm }) => {

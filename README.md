@@ -569,26 +569,26 @@ such as `/team-b/admins`.
 
 Once integrated, you can prompt Claude in natural language, for example:
 
-- “List the first 10 users in the `financement-realm` realm whose name contains `dupont`.”
-- “Show details for user `jdoe` in `financement-realm`, including their groups and realm roles.”
-- “Disable the account `olduser` in `financement-realm`.”
-- “Assign the `offline_access` realm role to `jdoe` in `financement-realm`.”
+- “List the first 10 users in the `my-realm` realm whose name contains `dupont`.”
+- “Show details for user `jdoe` in `my-realm`, including their groups and realm roles.”
+- “Disable the account `olduser` in `my-realm`.”
+- “Assign the `offline_access` realm role to `jdoe` in `my-realm`.”
 - “Set `jdoe`'s email to `jdoe@example.com` and mark it verified.”
 - “Send `jdoe` a VERIFY_EMAIL and UPDATE_PASSWORD action email.”
-- “Log `jdoe` out of all sessions in `financement-realm`.”
+- “Log `jdoe` out of all sessions in `my-realm`.”
 - “Create a `billing-admin` realm role and assign it to `jdoe`.”
-- “Rotate the client secret for `my-backend` in `financement-realm`.”
-- “Find all users in `financement-realm` with attribute `department = finance`.”
-- “Why did `jdoe`'s login fail yesterday in `financement-realm`?” (login events)
+- “Rotate the client secret for `my-backend` in `my-realm`.”
+- “Find all users in `my-realm` with attribute `department = finance`.”
+- “Why did `jdoe`'s login fail yesterday in `my-realm`?” (login events)
 - “Add a `department` claim mapper to the `my-backend` client.”
 - “Make `billing-admin` a composite role that includes `offline_access`.”
 - “Copy the `browser` flow to `browser-with-otp`, make OTP required, then bind it to the realm.”
 - “Why can't `jdoe` view the `invoices` resource of `my-backend`?” (authorization evaluation)
 - “Let the `finance` group view and edit `invoices` in `my-backend`.”
-- “Export `financement-realm` to `/Users/me/backups/financement.json`.”
-- “Clone `financement-realm` as `staging-realm` from that file.”
+- “Export `my-realm` to `/Users/me/backups/my-realm.json`.”
+- “Clone `my-realm` as `staging-realm` from that file.”
 - “Create an organization `Acme` with the domain `acme.com`, then invite `anna@acme.com` to it.”
-- “Connect `financement-realm` to our Active Directory at `ldaps://ad.example.com` and sync the users.”
+- “Connect `my-realm` to our Active Directory at `ldaps://ad.example.com` and sync the users.”
 
 Claude will pick the matching tool and fill in the arguments.
 

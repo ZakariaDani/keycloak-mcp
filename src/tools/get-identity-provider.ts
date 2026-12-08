@@ -11,7 +11,7 @@ export function registerGetIdentityProvider(server: McpServer) {
         "Get one identity provider by alias, including its settings and config (endpoints, " +
         "client id, etc). Keycloak masks secret values such as clientSecret.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         alias: z.string().describe("Identity provider alias, e.g. google")
       }
     },

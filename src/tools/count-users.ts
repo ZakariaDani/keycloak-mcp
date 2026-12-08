@@ -11,7 +11,7 @@ export function registerCountUsers(server: McpServer) {
         "Count users in a Keycloak realm, optionally matching a search term " +
         "(username/email/name). Useful before paginating with list-users.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         search: z.string().optional().describe("Optional filter on username/email/name")
       }
     },

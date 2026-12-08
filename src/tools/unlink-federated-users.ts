@@ -15,7 +15,7 @@ export function registerUnlinkFederatedUsers(server: McpServer) {
         "send-user-actions-email with UPDATE_PASSWORD). Use before delete-user-federation-provider " +
         "to keep the users. Affects ALL users of that provider.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Provider name")
       }
     },

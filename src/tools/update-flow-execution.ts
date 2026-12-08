@@ -15,7 +15,7 @@ export function registerUpdateFlowExecution(server: McpServer) {
         "listed in its requirementChoices. Careful: disabling a core step on the flow bound to " +
         "browser login can lock users out.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         flow: z.string().describe("Alias of the flow or subflow containing the step"),
         execution: z.string().describe("Step id, provider id (e.g. auth-otp-form) or display name"),
         requirement: requirementSchema.describe("New requirement")

@@ -14,7 +14,7 @@ export function registerListOrganizationMembers(server: McpServer) {
         "and membership type. MANAGED members were created through the organization; " +
         "UNMANAGED are existing users who joined it. Search and pagination supported.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         organization: z.string().describe("Organization name or alias"),
         search: z.string().optional().describe("Match on username, email or name"),
         membershipType: z.enum(["MANAGED", "UNMANAGED"]).optional().describe("Only this membership type"),

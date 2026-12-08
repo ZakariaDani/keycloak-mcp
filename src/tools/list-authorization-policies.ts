@@ -14,7 +14,7 @@ export function registerListAuthorizationPolicies(server: McpServer) {
         "strategy. Permissions (list-authorization-permissions) tie policies to resources. For " +
         "the members of a policy (which roles, users...) use export-authorization-settings.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend"),
         name: z.string().optional().describe("Filter on policy name (partial match)"),
         type: z.string().optional().describe("Filter on policy type, e.g. role"),

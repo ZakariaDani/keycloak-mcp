@@ -16,7 +16,7 @@ export function registerAddClientScopeProtocolMapper(server: McpServer) {
         "\"jsonType.label\": \"String\", \"id.token.claim\": \"true\", \"access.token.claim\": \"true\"}. " +
         "Fails if the scope already has a mapper with that name.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         scope: z.string().describe("Client scope name, e.g. billing"),
         name: z.string().describe("Name of the mapper, e.g. department-claim"),
         protocolMapper: z

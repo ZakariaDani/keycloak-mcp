@@ -11,7 +11,7 @@ export function registerSetRealmEnabled(server: McpServer) {
         "Enable or disable a Keycloak realm (by realm name). Disabling a realm immediately " +
         "prevents all logins to it, regardless of individual user status.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         enabled: z.boolean().describe("true to enable the realm, false to disable it")
       }
     },

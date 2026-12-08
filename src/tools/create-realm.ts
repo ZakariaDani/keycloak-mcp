@@ -13,7 +13,7 @@ export function registerCreateRealm(server: McpServer) {
         "service account only gets access to the new realm if it holds realm-management roles " +
         "there or the global admin role. Fails if the realm name already exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name used in URLs, e.g. financement-realm"),
+        realm: z.string().describe("Realm name used in URLs, e.g. my-realm"),
         displayName: z.string().optional().describe("Optional human-readable name"),
         enabled: z.boolean().default(true).describe("Enable the realm immediately")
       }

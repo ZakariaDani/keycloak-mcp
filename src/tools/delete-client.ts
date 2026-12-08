@@ -12,7 +12,7 @@ export function registerDeleteClient(server: McpServer) {
         "Delete a client (by clientId) from a realm, including its roles, secret and service " +
         "account. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The client's clientId string, e.g. my-backend")
       }
     },

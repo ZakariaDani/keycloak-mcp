@@ -12,7 +12,7 @@ export function registerDeleteClientRole(server: McpServer) {
         "Delete a role owned by a client (by clientId and role name). It is also removed from " +
         "every user, group and composite role that had it. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The client's clientId string, e.g. my-backend"),
         name: z.string().describe("Name of the client role to delete")
       }

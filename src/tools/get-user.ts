@@ -12,7 +12,7 @@ export function registerGetUser(server: McpServer) {
         "enabled/email-verified status. Optionally include the user's group memberships " +
         "and effective realm role mappings.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe"),
         includeGroups: z
           .boolean()

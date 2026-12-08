@@ -11,7 +11,7 @@ export function registerListIdentityProviders(server: McpServer) {
         "List the identity providers (Google, GitHub, SAML, OIDC brokers...) configured in a " +
         "realm: alias, provider type, display name and enabled status. Secrets are not returned.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm")
+        realm: z.string().describe("Realm name, e.g. my-realm")
       }
     },
     async ({ realm }) => {

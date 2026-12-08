@@ -12,7 +12,7 @@ export function registerDeleteProtocolMapper(server: McpServer) {
         "Remove a protocol mapper (by name) from a client. The claims it produced disappear " +
         "from newly issued tokens. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The client's clientId string, e.g. my-backend"),
         name: z.string().describe("Name of the mapper to delete")
       }

@@ -14,7 +14,7 @@ export function registerListAuthenticatorProviders(server: McpServer) {
         "auth-otp-form or auth-username-password-form; form-action lists steps usable inside " +
         "registration form subflows; client lists client authenticators.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         kind: z
           .enum(["authenticator", "form-action", "client"])
           .default("authenticator")

@@ -14,7 +14,7 @@ export function registerCreateAuthorizationResource(server: McpServer) {
         "already exist (see create-authorization-scope). A resource does nothing on its own: " +
         "grant access with create-authorization-permission. Fails if the name already exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend"),
         name: z.string().describe("Unique resource name, e.g. invoices"),
         displayName: z.string().optional().describe("Optional human-readable name"),

@@ -90,7 +90,7 @@ export function registerCreateAuthorizationPolicy(server: McpServer) {
         "logic NEGATIVE inverts the result. A policy grants nothing until a permission uses it " +
         "(create-authorization-permission). Fails if the name already exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend"),
         name: z.string().describe("Unique policy name, e.g. finance-staff-only"),
         type: z.enum(POLICY_TYPES).describe("Policy type"),

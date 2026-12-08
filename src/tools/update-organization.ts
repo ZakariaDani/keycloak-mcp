@@ -15,7 +15,7 @@ export function registerUpdateOrganization(server: McpServer) {
         "are MERGED into the existing ones. Use enabled=false to suspend an organization " +
         "without deleting it. Requires at least one field.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         organization: z.string().describe("Current organization name or alias"),
         newName: z.string().optional().describe("New name"),
         alias: z.string().optional().describe("New alias"),

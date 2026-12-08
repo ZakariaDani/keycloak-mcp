@@ -14,7 +14,7 @@ export function registerUpdateRealmSettings(server: McpServer) {
         "for event storage and set-realm-enabled to enable/disable. Requires at least one field. " +
         "Careful: sslRequired and passwordPolicy affect every user of the realm.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         displayName: z.string().optional().describe("Human-readable realm name"),
         registrationAllowed: z.boolean().optional().describe("Let users self-register"),
         registrationEmailAsUsername: z.boolean().optional().describe("Use the email as the username"),

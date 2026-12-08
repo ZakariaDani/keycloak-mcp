@@ -15,7 +15,7 @@ export function registerCreateOrganization(server: McpServer) {
         "add-organization-member or invite-organization-user. alias defaults to the name. " +
         "Needs the Organizations feature enabled in the realm. Fails if the name or alias exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Organization name, e.g. Acme Corp"),
         alias: z.string().optional().describe("URL-safe unique alias, e.g. acme (defaults to the name)"),
         description: z.string().optional().describe("Optional description"),

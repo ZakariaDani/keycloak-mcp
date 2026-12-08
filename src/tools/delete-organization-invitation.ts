@@ -13,7 +13,7 @@ export function registerDeleteOrganizationInvitation(server: McpServer) {
         "Cancel an organization invitation (identified by the invited email) so its link no " +
         "longer works. Does not affect anyone who already accepted it. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         organization: z.string().describe("Organization name or alias"),
         email: z.string().describe("Email the invitation was sent to")
       }

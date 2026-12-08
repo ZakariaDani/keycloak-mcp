@@ -12,7 +12,7 @@ export function registerCreateClientRole(server: McpServer) {
         "Create a role owned by a client (by clientId). Fails if the client already has a " +
         "role with that name.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The client's clientId string, e.g. my-backend"),
         name: z.string().describe("Name of the new client role, e.g. invoice-approver"),
         description: z.string().optional().describe("Optional human-readable description")

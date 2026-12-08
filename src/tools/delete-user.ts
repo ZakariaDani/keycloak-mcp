@@ -12,7 +12,7 @@ export function registerDeleteUser(server: McpServer) {
         "Permanently delete a user from a realm (by username). This cannot be undone; " +
         "consider set-user-enabled(false) if you only need to block access temporarily.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe")
       }
     },

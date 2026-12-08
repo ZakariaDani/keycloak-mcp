@@ -12,7 +12,7 @@ export function registerDeleteIdentityProvider(server: McpServer) {
         "links between it and users. Users who only signed in through it lose that login method. " +
         "Cannot be undone; prefer update-identity-provider with enabled=false to switch it off.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         alias: z.string().describe("Identity provider alias, e.g. google")
       }
     },

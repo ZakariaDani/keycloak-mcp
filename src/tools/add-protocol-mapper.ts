@@ -16,7 +16,7 @@ export function registerAddProtocolMapper(server: McpServer) {
         "\"claim.name\": \"department\", \"jsonType.label\": \"String\", \"id.token.claim\": \"true\", " +
         "\"access.token.claim\": \"true\"}. Fails if a mapper with that name already exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The client's clientId string, e.g. my-backend"),
         name: z.string().describe("Name of the mapper, e.g. department-claim"),
         protocolMapper: z

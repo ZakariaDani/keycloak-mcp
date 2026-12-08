@@ -13,7 +13,7 @@ export function registerRemoveClientScopeFromClient(server: McpServer) {
         "type must match how it was assigned: default or optional (see list-client-scopes with " +
         "a clientId). Idempotent.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The client's clientId string, e.g. my-backend"),
         scope: z.string().describe("Client scope name, e.g. profile"),
         type: z

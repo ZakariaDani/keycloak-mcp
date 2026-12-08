@@ -14,7 +14,7 @@ export function registerCreateIdentityProvider(server: McpServer) {
         "{authorizationUrl, tokenUrl, clientId, clientSecret} for a generic oidc provider. " +
         "config may contain secrets. Fails if the alias already exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         alias: z.string().describe("Unique alias used in login URLs, e.g. google"),
         providerId: z.string().describe("Provider type, e.g. google, github, oidc, saml"),
         displayName: z.string().optional().describe("Label shown on the login button"),

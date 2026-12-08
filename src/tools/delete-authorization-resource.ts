@@ -12,7 +12,7 @@ export function registerDeleteAuthorizationResource(server: McpServer) {
         "Delete a protected resource (by name) from a resource server. Permissions that only " +
         "covered this resource are left without a target. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend"),
         name: z.string().describe("Resource name to delete")
       }

@@ -11,7 +11,7 @@ export function registerListUsersWithRealmRole(server: McpServer) {
         "List users that have a given realm-level role assigned. Returns id, username, " +
         "email and enabled status. Supports pagination.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         roleName: z.string().describe("Realm role name, e.g. offline_access"),
         first: z.number().int().min(0).default(0).describe("Pagination offset"),
         max: z.number().int().min(1).max(200).default(50).describe("Page size")

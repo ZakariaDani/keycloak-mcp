@@ -16,7 +16,7 @@ export function registerCreateIdentityProviderMapper(server: McpServer) {
         "{\"syncMode\": \"INHERIT\", \"claim\": \"department\", \"user.attribute\": \"department\"}. " +
         "Fails if a mapper with that name already exists on the provider.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         alias: z.string().describe("Identity provider alias, e.g. google"),
         name: z.string().describe("Name of the mapper, e.g. department-to-attribute"),
         identityProviderMapper: z

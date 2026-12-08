@@ -14,7 +14,7 @@ export function registerDeleteAuthorizationPolicy(server: McpServer) {
         "left, a permission denies everyone. Check what depends on it first with " +
         "export-authorization-settings. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend"),
         name: z.string().describe("Policy name to delete")
       }

@@ -14,7 +14,7 @@ export function registerCreateClientScope(server: McpServer) {
         "\"include.in.token.scope\", \"display.on.consent.screen\" and \"consent.screen.text\". " +
         "Fails if the name already exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Scope name, e.g. billing"),
         description: z.string().optional().describe("Optional description"),
         protocol: z

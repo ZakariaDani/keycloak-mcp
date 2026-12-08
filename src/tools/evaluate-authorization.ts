@@ -16,7 +16,7 @@ export function registerEvaluateAuthorization(server: McpServer) {
         "evaluated. attributes sets extra context for time/attribute-based policies. Ideal for " +
         "debugging 'why can/can't this user access X'.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend"),
         username: z.string().describe("Exact username to evaluate for, e.g. jdoe"),
         resource: z.string().optional().describe("Resource name to evaluate, e.g. invoices"),

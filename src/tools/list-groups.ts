@@ -31,7 +31,7 @@ export function registerListGroups(server: McpServer) {
         "List groups of a Keycloak realm as a tree (id, name, path and nested subGroups). " +
         "Supports search and pagination over top-level groups.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         search: z.string().optional().describe("Optional filter on group name"),
         first: z.number().int().min(0).default(0).describe("Pagination offset"),
         max: z.number().int().min(1).max(200).default(50).describe("Page size")

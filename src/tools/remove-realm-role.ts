@@ -12,7 +12,7 @@ export function registerRemoveRealmRole(server: McpServer) {
         "Remove a realm-level role from a user (both identified by name). Idempotent: removing " +
         "a role the user does not have is a no-op.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe"),
         roleName: z.string().describe("Realm role name to remove, e.g. offline_access")
       }

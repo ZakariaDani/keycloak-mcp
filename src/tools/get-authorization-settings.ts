@@ -13,7 +13,7 @@ export function registerGetAuthorizationSettings(server: McpServer) {
         "enforcement mode, decision strategy and whether remote resource management is allowed. " +
         "Fails with a hint if authorization services are not enabled on the client.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend")
       }
     },

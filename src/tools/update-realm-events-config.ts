@@ -12,7 +12,7 @@ export function registerUpdateRealmEventsConfig(server: McpServer) {
         "stored separately; list-events and list-admin-events return nothing until the " +
         "matching one is enabled. Only supplied fields change. Requires at least one field.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         eventsEnabled: z.boolean().optional().describe("Store login/user events"),
         eventsExpiration: z
           .number()

@@ -14,7 +14,7 @@ export function registerGetAuthenticationFlow(server: McpServer) {
         "provider, whether it is a subflow, and which requirement values it accepts. Use the " +
         "step ids/names with update-flow-execution and delete-flow-execution.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         flow: z.string().describe("Top-level flow alias, e.g. browser")
       }
     },

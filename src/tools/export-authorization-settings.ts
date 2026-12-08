@@ -14,7 +14,7 @@ export function registerExportAuthorizationSettings(server: McpServer) {
         "referenced by name rather than id. The best way to see how everything fits together " +
         "(e.g. which roles a role policy contains) or to back it up. Can be large.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string, e.g. my-backend")
       }
     },

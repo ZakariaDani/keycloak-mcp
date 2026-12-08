@@ -14,7 +14,7 @@ export function registerAddFlowExecution(server: McpServer) {
         "New steps start DISABLED in Keycloak; pass requirement to set it in the same call. " +
         "Only a flow that is a custom copy can be edited, not a built-in.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         flow: z.string().describe("Alias of the flow or subflow to add to"),
         provider: z.string().describe("Step type id, e.g. auth-otp-form"),
         requirement: requirementSchema

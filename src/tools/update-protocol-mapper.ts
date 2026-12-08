@@ -13,7 +13,7 @@ export function registerUpdateProtocolMapper(server: McpServer) {
         "entries are MERGED into the existing config; other keys are kept. The mapper's name " +
         "and type cannot be changed: delete and re-add it for that.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The client's clientId string, e.g. my-backend"),
         name: z.string().describe("Name of the existing mapper"),
         config: z

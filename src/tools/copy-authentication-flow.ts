@@ -14,7 +14,7 @@ export function registerCopyAuthenticationFlow(server: McpServer) {
         "copy 'browser', change the copy, then bind it with set-realm-flow-binding. Fails if " +
         "newName already exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         flow: z.string().describe("Alias of the flow to copy, e.g. browser"),
         newName: z.string().describe("Alias for the copy, e.g. browser-with-otp")
       }

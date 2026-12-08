@@ -16,7 +16,7 @@ export function registerUpdateAuthorizationSettings(server: McpServer) {
         "is enough) or CONSENSUS (majority). Only supplied fields change; needs at least one. " +
         "Careful: DISABLED turns authorization off for the whole resource server.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The resource server's clientId string"),
         policyEnforcementMode: z.enum(["ENFORCING", "PERMISSIVE", "DISABLED"]).optional(),
         decisionStrategy: z.enum(["UNANIMOUS", "AFFIRMATIVE", "CONSENSUS"]).optional(),

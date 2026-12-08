@@ -12,7 +12,7 @@ export function registerDeleteIdentityProviderMapper(server: McpServer) {
         "Remove a mapper (by name) from an identity provider. Users already imported keep the " +
         "attributes/roles it set; future logins just stop applying it. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         alias: z.string().describe("Identity provider alias, e.g. google"),
         name: z.string().describe("Name of the mapper to delete")
       }

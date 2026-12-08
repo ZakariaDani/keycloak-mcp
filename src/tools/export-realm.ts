@@ -22,13 +22,13 @@ export function registerExportRealm(server: McpServer) {
         "Written files are readable by the owner only, and an existing file is not replaced " +
         "unless overwrite=true. The path must be inside KEYCLOAK_FILES_DIR when that is set.",
       inputSchema: {
-        realm: z.string().describe("Realm name to export, e.g. financement-realm"),
+        realm: z.string().describe("Realm name to export, e.g. my-realm"),
         exportClients: z.boolean().default(true).describe("Include clients"),
         exportGroupsAndRoles: z.boolean().default(true).describe("Include groups and roles"),
         outputFile: z
           .string()
           .optional()
-          .describe("Absolute path to write, ending in .json, e.g. /Users/me/backups/financement.json"),
+          .describe("Absolute path to write, ending in .json, e.g. /Users/me/backups/my-realm.json"),
         overwrite: z.boolean().default(false).describe("Replace outputFile if it already exists")
       }
     },

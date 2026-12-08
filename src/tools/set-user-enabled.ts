@@ -12,7 +12,7 @@ export function registerSetUserEnabled(server: McpServer) {
         "Enable or disable a user account (by username). Disabling immediately prevents the " +
         "user from logging in.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe"),
         enabled: z.boolean().describe("true to enable the account, false to disable it")
       }

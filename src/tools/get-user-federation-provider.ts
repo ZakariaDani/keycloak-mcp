@@ -13,7 +13,7 @@ export function registerGetUserFederationProvider(server: McpServer) {
         "DN, attribute names, edit mode, sync periods...). Secrets such as the bind credential " +
         "are never returned; secretsSet lists which ones are configured.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Provider name as shown in list-user-federation-providers")
       }
     },

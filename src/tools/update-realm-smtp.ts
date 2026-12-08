@@ -13,7 +13,7 @@ export function registerUpdateRealmSmtp(server: McpServer) {
         "SMTP config is kept. Requires at least one field. The password is write-only and is " +
         "not echoed back.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         host: z.string().optional().describe("SMTP host, e.g. smtp.example.com"),
         port: z.number().int().min(1).max(65535).optional().describe("SMTP port, e.g. 587"),
         from: z.string().email().optional().describe("Sender address, e.g. no-reply@example.com"),

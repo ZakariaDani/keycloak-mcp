@@ -24,7 +24,7 @@ export function registerCreateLdapUserFederation(server: McpServer) {
         "list-ldap-mappers. Run sync-user-federation-provider to import users up front. " +
         "Fails if a provider with that name exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Provider name, e.g. corporate-ad"),
         vendor: ldapVendorSchema.describe("Directory vendor: ad, rhds, tivoli, edirectory or other (e.g. OpenLDAP)"),
         connectionUrl: z.string().describe("LDAP URL, e.g. ldaps://ldap.example.com:636"),

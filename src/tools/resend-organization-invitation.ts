@@ -13,7 +13,7 @@ export function registerResendOrganizationInvitation(server: McpServer) {
         "Send an organization invitation (identified by the invited email) again, for example " +
         "after it expired or went missing. Needs SMTP configured on the realm.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         organization: z.string().describe("Organization name or alias"),
         email: z.string().describe("Email the invitation was sent to")
       }

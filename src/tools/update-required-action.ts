@@ -15,7 +15,7 @@ export function registerUpdateRequiredAction(server: McpServer) {
         "login. A disabled action cannot be a default. Only supplied fields change; requires at " +
         "least one.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         alias: z.string().describe("Required action alias, e.g. CONFIGURE_TOTP"),
         enabled: z.boolean().optional().describe("Enable or disable the action"),
         defaultAction: z.boolean().optional().describe("Assign it to every new user"),

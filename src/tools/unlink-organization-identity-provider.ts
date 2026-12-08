@@ -14,7 +14,7 @@ export function registerUnlinkOrganizationIdentityProvider(server: McpServer) {
         "kept in the realm; members of the organization can no longer use it through the " +
         "organization.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         organization: z.string().describe("Organization name or alias"),
         alias: z.string().describe("Identity provider alias, e.g. acme-oidc")
       }

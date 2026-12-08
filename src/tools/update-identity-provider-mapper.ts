@@ -13,7 +13,7 @@ export function registerUpdateIdentityProviderMapper(server: McpServer) {
         "entries are MERGED into the existing config; other keys are kept. The mapper's name " +
         "and type cannot be changed: delete and re-create it for that.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         alias: z.string().describe("Identity provider alias, e.g. google"),
         name: z.string().describe("Name of the existing mapper"),
         config: z

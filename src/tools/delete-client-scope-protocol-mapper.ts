@@ -12,7 +12,7 @@ export function registerDeleteClientScopeProtocolMapper(server: McpServer) {
         "Remove a protocol mapper (by name) from a client scope. Every client using the scope " +
         "stops getting that claim in newly issued tokens. Cannot be undone.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         scope: z.string().describe("Client scope name, e.g. billing"),
         name: z.string().describe("Name of the mapper to delete")
       }

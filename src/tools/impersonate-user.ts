@@ -13,7 +13,7 @@ export function registerImpersonateUser(server: McpServer) {
         "SENSITIVE: this grants the ability to act as the user; the response may contain " +
         "session/redirect data that should be handled as a credential.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe")
       }
     },

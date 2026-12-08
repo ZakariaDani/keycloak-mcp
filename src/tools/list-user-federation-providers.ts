@@ -13,7 +13,7 @@ export function registerListUserFederationProviders(server: McpServer) {
         "name, provider type, whether enabled, priority, edit mode and, for LDAP, the " +
         "connection URL. Use get-user-federation-provider for the full config.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm")
+        realm: z.string().describe("Realm name, e.g. my-realm")
       }
     },
     async ({ realm }) => {

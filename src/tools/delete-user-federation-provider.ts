@@ -15,7 +15,7 @@ export function registerDeleteUserFederationProvider(server: McpServer) {
         "unlink-federated-users first (they will need a password). Cannot be undone; to pause " +
         "instead, use update-user-federation-provider with enabled=false.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         name: z.string().describe("Provider name")
       }
     },

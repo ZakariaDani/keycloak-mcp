@@ -18,7 +18,7 @@ export function registerListLdapMappers(server: McpServer) {
         "control how LDAP attributes, groups and roles become Keycloak user attributes, groups " +
         "and roles.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         provider: z.string().describe("Federation provider name")
       }
     },

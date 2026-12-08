@@ -15,7 +15,7 @@ export function registerAddOrganizationMember(server: McpServer) {
         "unmanaged member. To bring in someone without an account, or to let them accept " +
         "first, use invite-organization-user instead. Fails if they are already a member.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         organization: z.string().describe("Organization name or alias"),
         username: z.string().describe("Exact username of the user, e.g. jdoe")
       }

@@ -12,7 +12,7 @@ export function registerGetClient(server: McpServer) {
         "settings, redirect URIs and web origins. Does not return the client secret " +
         "(use get-client-secret for that).",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         clientId: z.string().describe("The client's clientId string, e.g. account-console")
       }
     },

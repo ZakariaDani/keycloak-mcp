@@ -13,7 +13,7 @@ export function registerCreateAuthenticationFlow(server: McpServer) {
         "To start from a working flow instead, use copy-authentication-flow. Fails if the alias " +
         "already exists.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         alias: z.string().describe("Unique flow alias, e.g. browser-with-otp"),
         description: z.string().optional().describe("Optional description"),
         providerId: z

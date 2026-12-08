@@ -11,7 +11,7 @@ export function registerListRealmRoles(server: McpServer) {
         "List realm-level roles of a Keycloak realm. Returns id, name, description, " +
         "and whether the role is composite. Supports search and pagination.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         search: z.string().optional().describe("Optional filter on role name"),
         first: z.number().int().min(0).default(0).describe("Pagination offset"),
         max: z.number().int().min(1).max(200).default(50).describe("Page size")

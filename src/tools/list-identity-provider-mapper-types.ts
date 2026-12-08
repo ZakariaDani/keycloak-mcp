@@ -12,7 +12,7 @@ export function registerListIdentityProviderMapperTypes(server: McpServer) {
         "properties each one takes. Call this before create-identity-provider-mapper to get a " +
         "valid identityProviderMapper id and the right config keys.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         alias: z.string().describe("Identity provider alias, e.g. google")
       }
     },

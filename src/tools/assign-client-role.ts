@@ -12,7 +12,7 @@ export function registerAssignClientRole(server: McpServer) {
         "Assign a client-level role to a user (user by username, client by clientId string). " +
         "Idempotent: assigning an already-assigned role is a no-op.",
       inputSchema: {
-        realm: z.string().describe("Realm name, e.g. financement-realm"),
+        realm: z.string().describe("Realm name, e.g. my-realm"),
         username: z.string().describe("Exact username of the user, e.g. jdoe"),
         clientId: z.string().describe("The client's clientId string, e.g. account-console"),
         roleName: z.string().describe("Client role name to assign, e.g. manage-account")
