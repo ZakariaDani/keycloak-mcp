@@ -605,3 +605,7 @@ Claude will pick the matching tool and fill in the arguments.
 | `invite-organization-user` fails | The realm has no SMTP server configured; see `update-realm-smtp`. |
 | LDAP sync reports `failed` users or nothing is imported | Check `connectionUrl`, `usersDn` and the bind credentials with `get-user-federation-provider`; `list-ldap-mappers` shows how attributes are mapped. |
 | Changes not visible in Claude Desktop | Fully restart the app after editing the config. |
+
+## License
+
+[ISC](LICENSE)
