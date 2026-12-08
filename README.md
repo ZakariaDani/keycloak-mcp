@@ -1,5 +1,18 @@
 # Keycloak MCP Server
 
+> [!WARNING]
+> **Known security issues. Do not connect this server to a Keycloak you care about.** Use a disposable
+> instance only, until they are fixed.
+>
+> - Some delete and user tools can act on something other than what was asked for, up to **deleting a whole
+>   realm** or changing a user nobody named.
+> - A group given by name only may resolve to the wrong group.
+> - Changing the address of an LDAP or mail server can send the **stored password** to the new address.
+> - There is no read-only mode and no protection for the `master` realm beyond refusing to delete it.
+>
+> Sign-in also fails with a default service-account client. Please do not work around that (for example by
+> enabling refresh tokens for the client) while the issues above are open.
+
 An [MCP (Model Context Protocol)](https://modelcontextprotocol.io) server that exposes
 [Keycloak](https://www.keycloak.org/) admin operations as tools. It runs over **stdio**
 and is launched by an MCP client (Claude Desktop, Claude Code, the MCP Inspector, etc.).
